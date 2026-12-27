@@ -1,3 +1,11 @@
+# Note
+
+I have continued working on this mod on [Draftout](https://draftoutmc.com), which brings Lockout to a competitive environment! It has over 300 goals, a ranked leaderboard, challenge boards and so much more :)
+
+<a href="https://draftoutmc.com"><img width="1122" height="538" alt="image" src="https://github.com/user-attachments/assets/8d9db47a-e5fc-4e60-925f-2e1f311408e0" /></a>
+
+This repository is no longer maintained. You can check out forks of this project for updated Lockout versions.
+
 # Lockout
 Lockout Bingo with over 200 goals, inspired by Smallant's Lockout Bingo mod.
 
